@@ -1,0 +1,34 @@
+.contacts {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  box-shadow: 15px 15px 15px #30303179;
+  background: #eaeda2ea;
+  border-bottom: 2px solid #6203fb;
+  margin: 10px 0;
+  border-radius: 10px;
+}
+
+.contacts span {
+  cursor: pointer;
+}
+
+.select {
+  width: 15px;
+  height: 15px;
+  border: 2px solid #000;
+  border-radius: 3px;
+  background-color: #fff;
+  transition: all ease 0.2s;
+}
+
+.remove {
+  width: 15px;
+  height: 15px;
+  border: 2px solid #000;
+  border-radius: 3px;
+  background-color: #ff3969;
+  transition: all ease 0.2s;
+}
